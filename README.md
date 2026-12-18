@@ -1,7 +1,7 @@
 # AI_tandem_drift
 Assetto Corsa AI Tandem Drift
 
-Custom Lua app which enables lead/chase tandem drifting for off-line AI.
+"A game-quality off-line drift mode for Assetto Corsa"
 
 Compatible with CSP 0.2.11+ (tested with "New AI Behavior" off).
 Install under assettocorsa\apps\lua and enable within game.
