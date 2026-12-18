@@ -10,7 +10,7 @@ Set Opponent Strength to 100% (top speed managed by app).
 Set Opponent Aggression to 80% (governs AI avoidance behavior).
 
 Optionally, save custom AI vehicle setups under  
-%USERPROFILE%\Documents\Assetto Corsa\setups\<vehicle>\<track>\ai_default.ini.  
-  
-[![Supras at Ebisu Nishi](https://img.youtube.com/vi/i4XzgD5vZVs/hqdefault.jpg)](https://www.youtube.com/watch?v=i4XzgD5vZVs)  
+%USERPROFILE%\Documents\Assetto Corsa\setups\<vehicle>\<track>\ai_default.ini.
+
+[![Supras at Ebisu Nishi](https://img.youtube.com/vi/i4XzgD5vZVs/hqdefault.jpg)](https://www.youtube.com/watch?v=i4XzgD5vZVs)
 YouTube: Assetto Corsa Supras at Ebisu Nishi - AI Tandem Drift v1.0
