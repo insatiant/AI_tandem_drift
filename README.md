@@ -2,7 +2,7 @@
 **"A game-quality off-line drift mode for Assetto Corsa"**
 
 Compatible with CSP 0.2.11+ (tested with "New AI Behavior" off).  
-Install under assettocorsa\apps\lua and enable within game.
+Install under `assettocorsa\apps\lua` and enable within game.
 
 Set Opponent Strength to 90-100% (top speed managed by app).  
 Set Opponent Aggression to 80% (governs AI avoidance behavior).
