@@ -1,6 +1,4 @@
 # AI_tandem_drift
-Assetto Corsa AI Tandem Drift
-
 **"A game-quality off-line drift mode for Assetto Corsa"**
 
 Compatible with CSP 0.2.11+ (tested with "New AI Behavior" off).  
