@@ -11,4 +11,4 @@ Optionally, save custom AI vehicle setups (especially drivetrain differential) u
 `%USERPROFILE%\Documents\Assetto Corsa\setups\<vehicle>\<track>\ai_default.ini`.
 
 [![Supras at Ebisu Nishi](https://img.youtube.com/vi/i4XzgD5vZVs/hqdefault.jpg)](https://www.youtube.com/watch?v=i4XzgD5vZVs)  
-YouTube: Assetto Corsa Supras at Ebisu Nishi - AI Tandem Drift v1.0
+_YouTube: Assetto Corsa Supras at Ebisu Nishi - AI Tandem Drift v1.0_
